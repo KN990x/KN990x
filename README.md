@@ -64,7 +64,7 @@
       <img src="assets/logos/glassys.svg" width="64" height="64" alt="Glassys"><br>
       <b><a href="https://glassys.dev">Glassys</a></b><br>
       <sub><a href="https://glassys.dev">glassys.dev</a> · <a href="https://github.com/KN990x/Glassys">source</a></sub><br><br>
-      Self-hosted chat face for the coding agent already running on your machine: systems work on that host from a phone.<br><br>
+      Self-hosted chat for the coding agent on your Linux server, built for Linux sysadmins: services, logs and files from a phone.<br><br>
       <a href="https://github.com/KN990x/Glassys/stargazers"><img src="https://img.shields.io/github/stars/KN990x/Glassys?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
       <img src="https://img.shields.io/github/license/KN990x/Glassys?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
       <img src="https://img.shields.io/badge/status-v0.x-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="v0.x">
