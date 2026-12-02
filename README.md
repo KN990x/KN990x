@@ -23,15 +23,6 @@
 <table>
   <tr>
     <td align="center" width="440" valign="top">
-      <img src="assets/logos/pullpilot.png" width="64" height="64" alt="PullPilot"><br>
-      <b><a href="https://pullpilot.app">PullPilot</a></b><br>
-      <sub><a href="https://pullpilot.app">pullpilot.app</a> · <a href="https://github.com/KN990x/PullPilot">source</a></sub><br><br>
-      Self-hosted Docker Compose updater with scheduling and an automatic rollback when a deploy fails.<br><br>
-      <a href="https://github.com/KN990x/PullPilot/releases/latest"><img src="https://img.shields.io/github/v/release/KN990x/PullPilot?style=flat-square&label=release&labelColor=0a0a0a&color=2a2a2a" alt="Latest release"></a>
-      <a href="https://github.com/KN990x/PullPilot/stargazers"><img src="https://img.shields.io/github/stars/KN990x/PullPilot?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
-      <img src="https://img.shields.io/github/license/KN990x/PullPilot?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-    </td>
-    <td align="center" width="440" valign="top">
       <img src="assets/logos/vuzon.svg" width="64" height="64" alt="vuzon"><br>
       <b><a href="https://vuzon.cc">vuzon</a></b><br>
       <sub><a href="https://vuzon.cc">vuzon.cc</a> · <a href="https://github.com/KN990x/vuzon">source</a></sub><br><br>
@@ -39,17 +30,6 @@
       <a href="https://github.com/KN990x/vuzon/releases/latest"><img src="https://img.shields.io/github/v/release/KN990x/vuzon?style=flat-square&label=release&labelColor=0a0a0a&color=2a2a2a" alt="Latest release"></a>
       <a href="https://github.com/KN990x/vuzon/stargazers"><img src="https://img.shields.io/github/stars/KN990x/vuzon?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
       <img src="https://img.shields.io/github/license/KN990x/vuzon?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="440" valign="top">
-      <img src="assets/logos/easypages.svg" width="64" height="64" alt="EasyPages"><br>
-      <b><a href="https://easypages.app">EasyPages</a></b><br>
-      <sub><a href="https://easypages.app">easypages.app</a> · <a href="https://github.com/KN990x/EasyPages">source</a></sub><br><br>
-      A manager for Cloudflare Pages projects, deployments and settings.<br><br>
-      <a href="https://github.com/KN990x/EasyPages/releases/latest"><img src="https://img.shields.io/github/v/release/KN990x/EasyPages?style=flat-square&label=release&labelColor=0a0a0a&color=2a2a2a" alt="Latest release"></a>
-      <a href="https://github.com/KN990x/EasyPages/stargazers"><img src="https://img.shields.io/github/stars/KN990x/EasyPages?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
-      <img src="https://img.shields.io/github/license/KN990x/EasyPages?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
     </td>
     <td align="center" width="440" valign="top">
       <img src="assets/logos/tercio14.svg" width="64" height="64" alt="tercio14"><br>
@@ -59,15 +39,39 @@
       <img src="https://img.shields.io/badge/status-live-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Live">
     </td>
   </tr>
+</table>
+</div>
+
+<h2 align="center">Archived</h2>
+
+<p align="center"><sub>No longer maintained. The code stays available, read-only.</sub></p>
+
+<div align="center">
+<table>
   <tr>
-    <td align="center" width="880" valign="top" colspan="2">
-      <img src="assets/logos/glassys.svg" width="64" height="64" alt="Glassys"><br>
-      <b><a href="https://glassys.dev">Glassys</a></b><br>
-      <sub><a href="https://glassys.dev">glassys.dev</a> · <a href="https://github.com/KN990x/Glassys">source</a></sub><br><br>
-      Self-hosted chat for the coding agent on your Linux server, built for Linux sysadmins: services, logs and files from a phone.<br><br>
-      <a href="https://github.com/KN990x/Glassys/stargazers"><img src="https://img.shields.io/github/stars/KN990x/Glassys?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
+    <td align="center" width="293" valign="top">
+      <img src="assets/logos/pullpilot.png" width="48" height="48" alt="PullPilot"><br>
+      <b><a href="https://kn990x.dev/en/projects/pullpilot/">PullPilot</a></b><br>
+      <sub><a href="https://kn990x.dev/en/projects/pullpilot/">project page</a> · <a href="https://github.com/KN990x/PullPilot">source</a></sub><br><br>
+      Self-hosted Docker Compose updater with scheduling and an automatic rollback when a deploy fails.<br><br>
+      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
+      <img src="https://img.shields.io/github/license/KN990x/PullPilot?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
+    </td>
+    <td align="center" width="293" valign="top">
+      <img src="assets/logos/easypages.svg" width="48" height="48" alt="EasyPages"><br>
+      <b><a href="https://kn990x.dev/en/projects/easypages/">EasyPages</a></b><br>
+      <sub><a href="https://kn990x.dev/en/projects/easypages/">project page</a> · <a href="https://github.com/KN990x/EasyPages">source</a></sub><br><br>
+      A manager for Cloudflare Pages projects, deployments and settings.<br><br>
+      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
+      <img src="https://img.shields.io/github/license/KN990x/EasyPages?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
+    </td>
+    <td align="center" width="293" valign="top">
+      <img src="assets/logos/glassys.svg" width="48" height="48" alt="Glassys"><br>
+      <b><a href="https://kn990x.dev/en/projects/glassys/">Glassys</a></b><br>
+      <sub><a href="https://kn990x.dev/en/projects/glassys/">project page</a> · <a href="https://github.com/KN990x/Glassys">source</a></sub><br><br>
+      Self-hosted chat for the coding agent on your Linux server, built for Linux sysadmins.<br><br>
+      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
       <img src="https://img.shields.io/github/license/KN990x/Glassys?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-      <img src="https://img.shields.io/badge/status-v0.x-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="v0.x">
     </td>
   </tr>
 </table>
