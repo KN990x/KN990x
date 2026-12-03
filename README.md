@@ -7,7 +7,7 @@
 
 <p align="center">
   Independent developer. Custom software development: web applications, process automation and internal tools.<br>
-  Built on standards that last, mostly self-hosted, shipped as products.
+  Built on standards that last, shipped as products.
 </p>
 
 <div align="center">
@@ -25,8 +25,8 @@
     <td align="center" width="440" valign="top">
       <img src="assets/logos/vuzon.svg" width="64" height="64" alt="vuzon"><br>
       <b><a href="https://vuzon.cc">vuzon</a></b><br>
-      <sub><a href="https://vuzon.cc">vuzon.cc</a> · <a href="https://github.com/KN990x/vuzon">source</a></sub><br><br>
-      Self-hosted web panel to manage Cloudflare Email Routing aliases, rules and destinations from your homelab.<br><br>
+      <sub><a href="https://vuzon.cc">vuzon.cc</a> · <a href="https://app.vuzon.cc">app</a> · <a href="https://github.com/KN990x/vuzon">source</a></sub><br><br>
+      Email aliases on your own domain with Cloudflare Email Routing: free in the browser at app.vuzon.cc, or self-hosted with Docker. Your mail never passes through vuzon.<br><br>
       <a href="https://github.com/KN990x/vuzon/releases/latest"><img src="https://img.shields.io/github/v/release/KN990x/vuzon?style=flat-square&label=release&labelColor=0a0a0a&color=2a2a2a" alt="Latest release"></a>
       <a href="https://github.com/KN990x/vuzon/stargazers"><img src="https://img.shields.io/github/stars/KN990x/vuzon?style=flat-square&label=stars&labelColor=0a0a0a&color=2a2a2a" alt="Stars"></a>
       <img src="https://img.shields.io/github/license/KN990x/vuzon?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
@@ -42,40 +42,7 @@
 </table>
 </div>
 
-<h2 align="center">Archived</h2>
-
-<p align="center"><sub>No longer maintained. The code stays available, read-only.</sub></p>
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="293" valign="top">
-      <img src="assets/logos/pullpilot.png" width="48" height="48" alt="PullPilot"><br>
-      <b><a href="https://kn990x.dev/en/projects/pullpilot/">PullPilot</a></b><br>
-      <sub><a href="https://kn990x.dev/en/projects/pullpilot/">project page</a> · <a href="https://github.com/KN990x/PullPilot">source</a></sub><br><br>
-      Self-hosted Docker Compose updater with scheduling and an automatic rollback when a deploy fails.<br><br>
-      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
-      <img src="https://img.shields.io/github/license/KN990x/PullPilot?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-    </td>
-    <td align="center" width="293" valign="top">
-      <img src="assets/logos/easypages.svg" width="48" height="48" alt="EasyPages"><br>
-      <b><a href="https://kn990x.dev/en/projects/easypages/">EasyPages</a></b><br>
-      <sub><a href="https://kn990x.dev/en/projects/easypages/">project page</a> · <a href="https://github.com/KN990x/EasyPages">source</a></sub><br><br>
-      A manager for Cloudflare Pages projects, deployments and settings.<br><br>
-      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
-      <img src="https://img.shields.io/github/license/KN990x/EasyPages?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-    </td>
-    <td align="center" width="293" valign="top">
-      <img src="assets/logos/glassys.svg" width="48" height="48" alt="Glassys"><br>
-      <b><a href="https://kn990x.dev/en/projects/glassys/">Glassys</a></b><br>
-      <sub><a href="https://kn990x.dev/en/projects/glassys/">project page</a> · <a href="https://github.com/KN990x/Glassys">source</a></sub><br><br>
-      Self-hosted chat for the coding agent on your Linux server, built for Linux sysadmins.<br><br>
-      <img src="https://img.shields.io/badge/status-archived-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="Archived">
-      <img src="https://img.shields.io/github/license/KN990x/Glassys?style=flat-square&label=license&labelColor=0a0a0a&color=2a2a2a" alt="License">
-    </td>
-  </tr>
-</table>
-</div>
+<p align="center"><sub>Archived, no longer maintained: <a href="https://kn990x.dev/en/projects/pullpilot/">PullPilot</a> (<a href="https://github.com/KN990x/PullPilot">source</a>) · <a href="https://kn990x.dev/en/projects/easypages/">EasyPages</a> (<a href="https://github.com/KN990x/EasyPages">source</a>) · <a href="https://kn990x.dev/en/projects/glassys/">Glassys</a> (<a href="https://github.com/KN990x/Glassys">source</a>)</sub></p>
 
 <h2 align="center">In progress</h2>
 
@@ -83,7 +50,7 @@
 <table>
   <tr>
     <td align="center" width="440" valign="top">
-      <b>Cailla100</b><br><br>
+      <b>Casilla100</b><br><br>
       Simplified investment tax returns.<br><br>
       <img src="https://img.shields.io/badge/status-in%20progress-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="In progress">
     </td>
@@ -103,9 +70,8 @@
   <img src="https://img.shields.io/badge/Cloudflare_Workers-0a0a0a?style=flat-square&logo=cloudflare&logoColor=ededea" alt="Cloudflare Workers">
   <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=ededea" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=ededea" alt="React">
+  <img src="https://img.shields.io/badge/Hono-0a0a0a?style=flat-square&logo=hono&logoColor=ededea" alt="Hono">
   <img src="https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=ededea" alt="Node.js">
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=ededea" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-0a0a0a?style=flat-square&logo=fastapi&logoColor=ededea" alt="FastAPI">
   <img src="https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=ededea" alt="Docker">
 </div>
 

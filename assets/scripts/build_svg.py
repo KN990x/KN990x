@@ -12,7 +12,10 @@ KN990x-B/src/styles/base/variables.css y components/landing.css.
 
 Uso:
     python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-    .venv/bin/python build_svg.py [--fonts <dir de KN990x-B/node_modules/.pnpm>]
+    .venv/bin/python build_svg.py [--fonts <dir de kn990x-b/node_modules/.pnpm>] [--out <dir>]
+
+Por defecto busca las fuentes en ../kn990x-b (el clon del sitio junto a este repo)
+y escribe en assets/. Toma la version mas nueva de cada fuente que haya instalada.
 """
 
 from __future__ import annotations
@@ -28,15 +31,27 @@ from fontTools.varLib import instancer
 REPO = Path(__file__).resolve().parents[2]
 ASSETS = REPO / "assets"
 
-DEFAULT_FONT_ROOT = REPO.parent / "KN990x-B" / "node_modules" / ".pnpm"
-SPACE_GROTESK = (
-    "@fontsource-variable+space-grotesk@5.2.10/node_modules/@fontsource-variable/"
-    "space-grotesk/files/space-grotesk-latin-wght-normal.woff2"
-)
-JETBRAINS_MONO = (
-    "@fontsource-variable+jetbrains-mono@5.2.8/node_modules/@fontsource-variable/"
-    "jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2"
-)
+DEFAULT_FONT_ROOT = REPO.parent / "kn990x-b" / "node_modules" / ".pnpm"
+# Paquete de @fontsource-variable y fichero dentro de el. La version no va fija:
+# se elige la mas nueva instalada (ver find_font).
+SPACE_GROTESK = ("space-grotesk", "space-grotesk-latin-wght-normal.woff2")
+JETBRAINS_MONO = ("jetbrains-mono", "jetbrains-mono-latin-wght-normal.woff2")
+
+
+def _version_key(path: Path) -> tuple[int, ...]:
+    """Version del directorio de pnpm como tupla de enteros (5.2.10 > 5.2.8)."""
+    version = path.name.split("@")[-1].split("_")[0]
+    return tuple(int(part) if part.isdigit() else -1 for part in version.split("."))
+
+
+def find_font(root: Path, font: tuple[str, str]) -> Path | None:
+    """Ruta del woff2 en la version mas nueva instalada de @fontsource-variable/<paquete>."""
+    package, filename = font
+    candidates = [
+        d / "node_modules" / "@fontsource-variable" / package / "files" / filename
+        for d in sorted(root.glob(f"@fontsource-variable+{package}@*"), key=_version_key, reverse=True)
+    ]
+    return next((c for c in candidates if c.exists()), None)
 
 WORDMARK = "KN990x"
 KICKER = "SOFTWARE · AUTOMATION · INTERNAL TOOLS"
@@ -204,23 +219,26 @@ def build_rule(theme_name: str) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fonts", type=Path, default=DEFAULT_FONT_ROOT,
-                        help="raiz de node_modules/.pnpm en el repo KN990x-B")
+                        help="raiz de node_modules/.pnpm en el repo kn990x-b")
+    parser.add_argument("--out", type=Path, default=ASSETS,
+                        help="carpeta donde escribir los SVG (por defecto, assets/)")
     args = parser.parse_args()
 
-    sans_path = args.fonts / SPACE_GROTESK
-    mono_path = args.fonts / JETBRAINS_MONO
-    for path in (sans_path, mono_path):
-        if not path.exists():
-            raise SystemExit(f"No encuentro la fuente: {path}\nPasa --fonts con la ruta correcta.")
+    sans_path = find_font(args.fonts, SPACE_GROTESK)
+    mono_path = find_font(args.fonts, JETBRAINS_MONO)
+    for font, path in ((SPACE_GROTESK, sans_path), (JETBRAINS_MONO, mono_path)):
+        if path is None:
+            raise SystemExit(f"No encuentro {font[0]} en {args.fonts}\nPasa --fonts con la ruta correcta.")
 
     sans = Typesetter(sans_path, 700)   # display del wordmark
     mono = Typesetter(mono_path, 500)   # kicker en mono, como los metadatos del sitio
 
-    ASSETS.mkdir(parents=True, exist_ok=True)
+    out = args.out
+    out.mkdir(parents=True, exist_ok=True)
     for theme in THEMES:
-        (ASSETS / f"banner-{theme}.svg").write_text(build_banner(theme, sans, mono), encoding="utf-8")
-        (ASSETS / f"rule-{theme}.svg").write_text(build_rule(theme), encoding="utf-8")
-        print(f"escrito assets/banner-{theme}.svg  assets/rule-{theme}.svg")
+        (out / f"banner-{theme}.svg").write_text(build_banner(theme, sans, mono), encoding="utf-8")
+        (out / f"rule-{theme}.svg").write_text(build_rule(theme), encoding="utf-8")
+        print(f"escrito {out / f'banner-{theme}.svg'}  {out / f'rule-{theme}.svg'}")
 
 
 if __name__ == "__main__":
