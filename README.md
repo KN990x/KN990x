@@ -44,25 +44,6 @@
 
 <p align="center"><sub>Archived, no longer maintained: <a href="https://kn990x.dev/en/projects/pullpilot/">PullPilot</a> (<a href="https://github.com/KN990x/PullPilot">source</a>) · <a href="https://kn990x.dev/en/projects/easypages/">EasyPages</a> (<a href="https://github.com/KN990x/EasyPages">source</a>) · <a href="https://kn990x.dev/en/projects/glassys/">Glassys</a> (<a href="https://github.com/KN990x/Glassys">source</a>)</sub></p>
 
-<h2 align="center">In progress</h2>
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="440" valign="top">
-      <b>Casilla100</b><br><br>
-      Simplified investment tax returns.<br><br>
-      <img src="https://img.shields.io/badge/status-in%20progress-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="In progress">
-    </td>
-    <td align="center" width="440" valign="top">
-      <b>Genealo</b><br><br>
-      Build and visualize family trees.<br><br>
-      <img src="https://img.shields.io/badge/status-in%20progress-0a0a0a?style=flat-square&labelColor=0a0a0a&color=2a2a2a" alt="In progress">
-    </td>
-  </tr>
-</table>
-</div>
-
 <h2 align="center">Stack</h2>
 
 <div align="center">
